@@ -1,5 +1,7 @@
 # Swifty Companion
 
+[![CI](https://github.com/BenGallagh42/swifty-companion-ios/actions/workflows/ci.yml/badge.svg)](https://github.com/BenGallagh42/swifty-companion-ios/actions/workflows/ci.yml)
+
 An iPhone app built with Swift and SwiftUI. Type a login and it shows that person's public profile from the 42 network's API: photo, level, location, skills and project history.
 
 <img src="docs/screenshot.png" alt="Swifty Companion search screen" width="300" />
@@ -36,3 +38,7 @@ Sources/
 4. Open `SwiftyCompanion.xcodeproj` in Xcode and run it on the iOS Simulator.
 
 The API fields the app relies on are listed in [`docs/42-api-reference.md`](docs/42-api-reference.md).
+
+## License
+
+MIT, see [LICENSE](LICENSE).

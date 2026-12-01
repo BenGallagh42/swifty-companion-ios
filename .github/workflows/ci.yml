@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      # Placeholder keys: enough to compile, no real API calls
+      - run: cp Sources/Config/Secrets.swift.example Sources/Config/Secrets.swift
+
+      - name: Build for the iOS Simulator
+        run: >-
+          xcodebuild
+          -project SwiftyCompanion.xcodeproj
+          -scheme SwiftyCompanion
+          -destination 'generic/platform=iOS Simulator'
+          CODE_SIGNING_ALLOWED=NO
+          build
